@@ -1,0 +1,32 @@
+A vs B: replayed from run 1 log
+A vs C: replayed from run 1 log
+A vs D: replayed from run 1 log
+A vs E: replayed from run 1 log
+B vs C: replayed from run 1 log
+B vs D: replayed from run 1 log
+B vs E (B first): E wins, margin 2
+B vs E (E first): E wins, margin 2
+  retry 1 (HTTP 404) — waiting 65s
+C vs D (C first): D wins, margin 2
+  retry 1 (HTTP 404) — waiting 65s
+C vs D (D first): D wins, margin 2
+  retry 1 (HTTP 404) — waiting 65s
+  retry 2 (HTTP 404) — waiting 65s
+C vs E (C first): E wins, margin 2
+  retry 1 (HTTP 404) — waiting 65s
+C vs E (E first): E wins, margin 2
+  retry 1 (HTTP 404) — waiting 65s
+  retry 2 (HTTP 404) — waiting 65s
+D vs E (D first): E wins, margin 2
+  retry 1 (HTTP 404) — waiting 65s
+D vs E (E first): E wins, margin 2
+
+Mean scores: {
+  A: 0.6,
+  B: 0.45,
+  C: 0.35000000000000003,
+  D: 0.45,
+  E: 0.6499999999999999
+}
+Ranking: E 0.650, A 0.600, B 0.450, D 0.450, C 0.350
+Wrote blind-test-results.json

@@ -1,0 +1,15 @@
+A vs B (A first): A wins, margin 2
+A vs B (B first): A wins, margin 2
+A vs C (A first): A wins, margin 2
+A vs C (C first): A wins, margin 2
+A vs D (A first): D wins, margin 2
+A vs D (D first): A wins, margin 2
+A vs E (A first): E wins, margin 2
+A vs E (E first): A wins, margin 2
+B vs C (B first): B wins, margin 2
+B vs C (C first): C wins, margin 2
+  retry 1 (HTTP 404) — waiting 65s
+B vs D (B first): B wins, margin 2
+B vs D (D first): B wins, margin 2
+B vs E (B first): E wins, margin 2
+B vs E (E first): E wins, margin 2

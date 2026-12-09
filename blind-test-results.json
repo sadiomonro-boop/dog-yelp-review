@@ -1,0 +1,166 @@
+{
+  "candidates": {
+    "A": "One star for the vacuum: it roars, eats my crumbs, chases me off my own rug, and never apologizes — but it found the cheese I buried, so I let it live.",
+    "B": "Five stars for the vet: she poked my butt, found a treat behind my ear, and I still left wagging — best belly rubs in town, would get weighed again.",
+    "C": "Five stars for the mailman: he comes every day, never stays, smells like adventure, and rings the doorbell — the best sound in my whole life.",
+    "D": "One star for bath time: lured in with peanut butter, then they washed away my finest mud smell — I smell like flowers now, and I am furious.",
+    "E": "Five stars for dropped cheese: it fell from the sky, smelled like heaven, lasted two seconds, and I have stared at that exact floor spot ever since."
+  },
+  "means": {
+    "A": 0.6,
+    "B": 0.45,
+    "C": 0.35000000000000003,
+    "D": 0.45,
+    "E": 0.6499999999999999
+  },
+  "ranking": [
+    "E",
+    "A",
+    "B",
+    "D",
+    "C"
+  ],
+  "calls": [
+    {
+      "pair": "A vs B",
+      "calls": [
+        {
+          "winner": "A",
+          "margin": 2
+        },
+        {
+          "winner": "A",
+          "margin": 2
+        }
+      ],
+      "gameScoreX": 0.7
+    },
+    {
+      "pair": "A vs C",
+      "calls": [
+        {
+          "winner": "A",
+          "margin": 2
+        },
+        {
+          "winner": "A",
+          "margin": 2
+        }
+      ],
+      "gameScoreX": 0.7
+    },
+    {
+      "pair": "A vs D",
+      "calls": [
+        {
+          "winner": "D",
+          "margin": 2
+        },
+        {
+          "winner": "A",
+          "margin": 2
+        }
+      ],
+      "gameScoreX": 0.5
+    },
+    {
+      "pair": "A vs E",
+      "calls": [
+        {
+          "winner": "E",
+          "margin": 2
+        },
+        {
+          "winner": "A",
+          "margin": 2
+        }
+      ],
+      "gameScoreX": 0.5
+    },
+    {
+      "pair": "B vs C",
+      "calls": [
+        {
+          "winner": "B",
+          "margin": 2
+        },
+        {
+          "winner": "C",
+          "margin": 2
+        }
+      ],
+      "gameScoreX": 0.5
+    },
+    {
+      "pair": "B vs D",
+      "calls": [
+        {
+          "winner": "B",
+          "margin": 2
+        },
+        {
+          "winner": "B",
+          "margin": 2
+        }
+      ],
+      "gameScoreX": 0.7
+    },
+    {
+      "pair": "B vs E",
+      "calls": [
+        {
+          "winner": "E",
+          "margin": 2
+        },
+        {
+          "winner": "E",
+          "margin": 2
+        }
+      ],
+      "gameScoreX": 0.30000000000000004
+    },
+    {
+      "pair": "C vs D",
+      "calls": [
+        {
+          "winner": "D",
+          "margin": 2
+        },
+        {
+          "winner": "D",
+          "margin": 2
+        }
+      ],
+      "gameScoreX": 0.30000000000000004
+    },
+    {
+      "pair": "C vs E",
+      "calls": [
+        {
+          "winner": "E",
+          "margin": 2
+        },
+        {
+          "winner": "E",
+          "margin": 2
+        }
+      ],
+      "gameScoreX": 0.30000000000000004
+    },
+    {
+      "pair": "D vs E",
+      "calls": [
+        {
+          "winner": "E",
+          "margin": 2
+        },
+        {
+          "winner": "E",
+          "margin": 2
+        }
+      ],
+      "gameScoreX": 0.30000000000000004
+    }
+  ],
+  "note": "6 games replayed verbatim from run-1 log (process killed by SIGTERM after 12/20 calls); 4 games judged fresh in this run"
+}
